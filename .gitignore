@@ -1,0 +1,9 @@
+bin/
+obj/
+.vs/
+.vscode/
+*.user
+server-stats.json
+*.docx
+звіти/
+pr_*_/
